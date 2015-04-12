@@ -1,5 +1,5 @@
 /usr/bin/kdocker   (= shell script? - 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code))  
-/usr/lib/kdockerd  (daemon does everything)  
+/usr/share/kdocker/kdocker-daemon  (does everything)  
 
 /usr/share/dbus-1/services/kdocker-daemon.service  
 Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.service ]
@@ -13,4 +13,10 @@ Invoking a method from the console will try to start the daemon unless running a
     dbus-send --dest=com.kdocker                     \  
                     /com/kdocker/sample/object/name  \  
                      com.kdocker.ExampleMethod
+
+com.kdocker.xml  
+    [qdbusxml2cpp](http://doc.qt.io/qt-5/qdbusxml2cpp.html) com.kdocker.xml -a com_kdocker_adaptor.cpp  
+    qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
+
+appdata.xml  (also provides kdocker-daemon binary)  
 
