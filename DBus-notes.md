@@ -10,5 +10,7 @@ Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.servi
 
 Invoking a method from the console will try to initiate the daemon:
 
-    dbus-send --dest=com.kdocker  /com/kdocker/sample/object/name  com.kdocker.ExampleMethod
+    dbus-send --dest=com.kdocker                     \  
+                    /com/kdocker/sample/object/name  \  
+                     com.kdocker.ExampleMethod
 
