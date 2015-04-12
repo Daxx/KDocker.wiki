@@ -1,2 +1,2 @@
-[DBus notes]
+[[DBus notes]]
 
