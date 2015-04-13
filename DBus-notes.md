@@ -6,7 +6,7 @@ Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.servi
 
     [D-BUS Service]
     Name=com.kdocker
-    Exec=/usr/bin/kdockerd  
+    Exec=/usr/share/kdocker/kdocker-daemon  
 
 Invoking a method from the console will try to start the daemon unless running already:
 
