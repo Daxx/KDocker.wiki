@@ -1,6 +1,9 @@
 /usr/bin/kdocker   (= shell script? - 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code))  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
 
+Suffixes of "d" and "-daemon" are common -  
+ "kdocker-daemon" used so it's easy to globally search & replace, if required.
+
 /usr/share/dbus-1/services/kdocker-daemon.service  
 Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.service ]
 
