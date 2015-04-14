@@ -21,7 +21,7 @@ com.kdocker.xml
     [qdbusxml2cpp](http://doc.qt.io/qt-5/qdbusxml2cpp.html) com.kdocker.xml -a com_kdocker_adaptor.cpp  
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
-appdata.xml  (ADD: also provides kdocker-daemon binary)  
+appdata.xml  (+ADD+: also provides kdocker-daemon binary)  
 
 **Further information**:  
 http://lists.freedesktop.org/archives/xdg/2013-June/012828.html  
