@@ -23,3 +23,5 @@ com.kdocker.xml
 
 appdata.xml  (ADD: also provides kdocker-daemon binary)  
 
+**Further information**:  
+http://lists.freedesktop.org/archives/xdg/2013-June/012828.html  
