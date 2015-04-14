@@ -6,7 +6,7 @@
 - http://www.freedesktop.org/wiki/Software/dbus/
 
 &nbsp;  
-/usr/bin/kdocker   (= shell script? - 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code))  
+/usr/bin/kdocker   (= shell script : 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code))  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
 
 Suffixes of "d" and "-daemon" are common;  
