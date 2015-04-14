@@ -1,3 +1,11 @@
+> ## **What is D-Bus?**
+> D-Bus is a message bus system, a simple way for applications to talk to one another.
+> In addition to interprocess communication, D-Bus helps coordinate process lifecycle;
+> it makes it simple and reliable to code a "single instance" application or daemon,
+> and to launch applications and daemons on demand when their services are needed.  
+- http://www.freedesktop.org/wiki/Software/dbus/
+
+&nbsp;  
 /usr/bin/kdocker   (= shell script? - 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code))  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
 
