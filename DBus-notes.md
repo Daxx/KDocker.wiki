@@ -5,14 +5,12 @@
 > and to launch applications and daemons on demand when their services are needed.  
 - http://www.freedesktop.org/wiki/Software/dbus/
 
-### KDocker script  
+### KDocker shell script  
 /usr/bin/kdocker   ( 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code) ;)  
 
 Invoking a method from the console will try to start the daemon unless running already:
 
-    dbus-send --dest=com.kdocker                     \  
-                    /com/kdocker/sample/object/name  \  
-                     com.kdocker.ExampleMethod
+    dbus-send --dest=com.kdocker  /com/kdocker/sample/object/name  com.kdocker.Exec string:\""$@"\"
 
 ### KDocker daemon  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
