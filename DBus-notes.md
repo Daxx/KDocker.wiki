@@ -64,4 +64,4 @@ appdata.xml  (+ADD+: also provides kdocker-daemon binary)
 ### **Further information**:  
 [D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
 https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
-(13 April 2015) [KDBUS To Be Included In The Linux 4.1 Kernel](http://www.phoronix.com/scan.php?page=news_item&px=KDBUS-For-Linux-4.1)
+[KDBUS To Be Included In The Linux 4.1 Kernel](http://www.phoronix.com/scan.php?page=news_item&px=KDBUS-For-Linux-4.1) (13 April 2015) 
