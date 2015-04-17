@@ -10,13 +10,33 @@
 
 Invoking a method from the console will try to start the daemon unless running already:
 
-    dbus-send  --print-reply --dest=com.kdocker  /com/kdocker/sample/object/name  com.kdocker.Exec string:\""$@"\"
+    dbus-send  --print-reply --dest=com.kdocker  /KDocker  com.kdocker.exec  string:"-v"
+
+-OR-  
+
+    qdbus com.kdocker /KDocker exec "-v"
+
+-OR-  
+
+    kdocker -v  
 
 ### KDocker daemon  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
 
 Suffixes of "d" and "-daemon" are common;  
 &nbsp;&nbsp;"kdocker-daemon" used so it's easy to globally search & replace, if required.
+
+    $ qdbus com.kdocker /KDocker
+    signal void com.kdocker.docking(uint appWindowId)
+    signal void com.kdocker.undocking(uint appWindowId)  
+    method QString com.kdocker.exec(QString argv)  
+    signal void org.freedesktop.DBus.Properties.PropertiesChanged(QString interface_name, QVariantMap changed_properties, QStringList invalidated_properties)  
+    method QDBusVariant org.freedesktop.DBus.Properties.Get(QString interface_name, QString property_name)  
+    method QVariantMap org.freedesktop.DBus.Properties.GetAll(QString interface_name)  
+    method void org.freedesktop.DBus.Properties.Set(QString interface_name, QString property_name, QDBusVariant value)  
+    method QString org.freedesktop.DBus.Introspectable.Introspect()  
+    method QString org.freedesktop.DBus.Peer.GetMachineId()  
+    method void org.freedesktop.DBus.Peer.Ping()  
 
 ### Daemon activate on-demand  
 /usr/share/dbus-1/services/kdocker-daemon.service  
@@ -34,6 +54,7 @@ Created by qmake:
 > The XML string describes the interfaces, methods, and signals of the object.  
 
 com.kdocker.xml  
+    qmake calls this utility via 
     [qdbusxml2cpp](http://doc.qt.io/qt-5/qdbusxml2cpp.html) com.kdocker.xml -a com_kdocker_adaptor.cpp  
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
@@ -41,5 +62,6 @@ com.kdocker.xml
 appdata.xml  (+ADD+: also provides kdocker-daemon binary)  
 
 **Further information**:  
-http://lists.freedesktop.org/archives/xdg/2013-June/012828.html  
-https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces
+[D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
+https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
+[KDBUS To Be Included In The Linux 4.1 Kernel (13 April 2015)](http://www.phoronix.com/scan.php?page=news_item&px=KDBUS-For-Linux-4.1)
