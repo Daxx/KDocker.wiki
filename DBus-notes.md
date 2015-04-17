@@ -14,7 +14,7 @@ Invoking a method from the console will try to start the daemon unless running a
 
 -OR-  
 
-    qdbus com.kdocker /KDocker exec "-v"
+    qdbus  com.kdocker  /KDocker  exec  "-v"
 
 -OR-  
 
