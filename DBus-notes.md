@@ -39,7 +39,7 @@ Suffixes of "d" and "-daemon" are common;
     method void org.freedesktop.DBus.Peer.Ping()  
 
 ### Daemon activation-on-demand  
-/usr/share/dbus-1/services/kdocker-daemon.service  
+Service file location: /usr/share/dbus-1/services/kdocker-daemon.service  
 Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.service ]  
 Created by qmake:
 
@@ -47,6 +47,8 @@ Created by qmake:
     Name=com.kdocker
     Exec=/usr/share/kdocker/kdocker-daemon  
 
+[D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
+[DBus Activation Tutorial](http://raphael.slinckx.net/blog/documents/dbus-tutorial)  
 
 ### Introspection  
 > D-Bus objects may support the interface org.freedesktop.DBus.Introspectable.
@@ -58,10 +60,10 @@ com.kdocker.xml
     [qdbusxml2cpp](http://doc.qt.io/qt-5/qdbusxml2cpp.html) com.kdocker.xml -a com_kdocker_adaptor.cpp  
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
+https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
+
 ### ToDo:
 appdata.xml  (+ADD+: also provides kdocker-daemon binary)  
 
 ### **Further information**:  
-[D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
-https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
 [KDBUS To Be Included In The Linux 4.1 Kernel](http://www.phoronix.com/scan.php?page=news_item&px=KDBUS-For-Linux-4.1) (13 April 2015) 
