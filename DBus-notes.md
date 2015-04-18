@@ -38,7 +38,7 @@ Suffixes of "d" and "-daemon" are common;
     method QString org.freedesktop.DBus.Peer.GetMachineId()  
     method void org.freedesktop.DBus.Peer.Ping()  
 
-### Daemon activate on-demand  
+### Daemon activation-on-demand  
 /usr/share/dbus-1/services/kdocker-daemon.service  
 Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.service ]  
 Created by qmake:
