@@ -48,7 +48,6 @@ Created by qmake:
     Exec=/usr/share/kdocker/kdocker-daemon  
 
 [D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
-[DBus Activation Tutorial](http://raphael.slinckx.net/blog/documents/dbus-tutorial)  
 
 ### Introspection  
 > D-Bus objects may support the interface org.freedesktop.DBus.Introspectable.
