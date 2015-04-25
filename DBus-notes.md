@@ -3,7 +3,7 @@
 > In addition to interprocess communication, D-Bus helps coordinate process lifecycle;
 > it makes it simple and reliable to code a "single instance" application or daemon,
 > and to launch applications and daemons on demand when their services are needed.  
-- http://www.freedesktop.org/wiki/Software/dbus/
+[http://www.freedesktop.org/wiki/Software/dbus/]
 
 ### KDocker shell script  
 /usr/bin/kdocker   ( 0.001 [KLOC](http://en.wikipedia.org/wiki/Source_lines_of_code) ;)  
@@ -67,7 +67,7 @@ Oh dear! Makefiles.
 Normally, you would compile to a build directory and run from there but d-bus activation requires the .service file to be in either /usr.. or $HOME.. which, logically, would be available only after an install.  
 Once installed to $HOME.. (which overrides /usr..), it would be rude to assume that the .service file belongs to us, therefore difficult to delete.  
 It might be wiser to detect whether the .service file exists from the kdocker client and suggest starting it manually, otherwise - or just recommend to install, first.  Then: How to test a new version without overwriting a live .service file which points to another version in use?  
-  Version the service name?  com.kdocker.v5-0  
+- Version the service name?  com.kdocker.v5-0  
 
 
 ### ToDo:
