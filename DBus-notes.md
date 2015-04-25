@@ -10,7 +10,7 @@
 
 Invoking a method from the console will try to start the daemon unless running already:
 
--    dbus-send  --print-reply=literal --dest=com.kdocker  /KDocker  com.kdocker.exec  string:"-v"
+    - dbus-send  --print-reply=literal --dest=com.kdocker  /KDocker  com.kdocker.exec  string:"-v"
 
 -OR-  
 
