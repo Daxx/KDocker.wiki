@@ -65,8 +65,8 @@ com.kdocker.xml
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
 https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
-
-<p/><p/>
+  
+  
 ### Build / Install
 
 Oh dear! Makefiles.  
