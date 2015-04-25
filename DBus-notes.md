@@ -21,6 +21,7 @@ Invoking a method from the console will try to start the daemon unless running a
 3. 
 
         kdocker -v  
+
 <p/>
 ### KDocker daemon  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
@@ -39,6 +40,7 @@ Suffixes of "d" and "-daemon" are common;
     method QString org.freedesktop.DBus.Introspectable.Introspect()  
     method QString org.freedesktop.DBus.Peer.GetMachineId()  
     method void org.freedesktop.DBus.Peer.Ping()  
+
 <p/>
 ### Daemon activation-on-demand  
 Service file location: /usr/share/dbus-1/services/kdocker-daemon.service  
@@ -50,6 +52,7 @@ Created by qmake:
     Exec=/usr/share/kdocker/kdocker-daemon  
 
 [D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
+
 <p/>
 ### Introspection  
 > D-Bus objects may support the interface org.freedesktop.DBus.Introspectable.
@@ -62,6 +65,7 @@ com.kdocker.xml
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
 https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
+
 <p/>
 ### Build / Install
 
@@ -74,6 +78,7 @@ It might be wiser to detect whether the .service file exists from the kdocker cl
 <p/>
 ### ToDo:
 appdata.xml  (+ADD+: also provides kdocker-daemon binary)  
+
 <p/>
 ### **Further information**:  
 [KDBUS To Be Included In The Linux 4.1 Kernel](http://www.phoronix.com/scan.php?page=news_item&px=KDBUS-For-Linux-4.1) (13 April 2015) 
