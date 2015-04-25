@@ -22,7 +22,6 @@ Invoking a method from the console will try to start the daemon unless running a
 
         kdocker -v  
 
-<p/>
 ### KDocker daemon  
 /usr/share/kdocker/kdocker-daemon  (does everything)  
 
@@ -41,7 +40,6 @@ Suffixes of "d" and "-daemon" are common;
     method QString org.freedesktop.DBus.Peer.GetMachineId()  
     method void org.freedesktop.DBus.Peer.Ping()  
 
-<p/>
 ### Daemon activation-on-demand  
 Service file location: /usr/share/dbus-1/services/kdocker-daemon.service  
 Can be overridden from [ $HOME/.local/share/dbus-1/services/kdocker-daemon.service ]  
@@ -53,7 +51,6 @@ Created by qmake:
 
 [D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
 
-<p/>
 ### Introspection  
 > D-Bus objects may support the interface org.freedesktop.DBus.Introspectable.
 > This interface has one method Introspect which takes no arguments and returns an XML string.
@@ -65,8 +62,7 @@ com.kdocker.xml
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
 https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
-  
-  
+
 ### Build / Install
 
 Oh dear! Makefiles.  
@@ -75,10 +71,8 @@ Once installed to $HOME.. (which overrides /usr..), it would be rude to assume t
 It might be wiser to detect whether the .service file exists from the kdocker client and suggest starting it manually, otherwise - or just recommend to install, first.  Then: How to test a new version without overwriting a live .service file which points to another version in use?  
 - Version the service name?  com.kdocker.v5-0  
 
-<p/>
 ### ToDo:
 appdata.xml  (+ADD+: also provides kdocker-daemon binary)  
 
-<p/>
 ### **Further information**:  
 [KDBUS To Be Included In The Linux 4.1 Kernel](http://www.phoronix.com/scan.php?page=news_item&px=KDBUS-For-Linux-4.1) (13 April 2015) 
