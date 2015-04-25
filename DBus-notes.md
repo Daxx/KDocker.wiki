@@ -12,6 +12,7 @@ Invoking a method from the console will try to start the daemon unless running a
 
 -
 
+
     dbus-send  --print-reply=literal --dest=com.kdocker  /KDocker  com.kdocker.exec  string:"-v"
 
 -OR-  
