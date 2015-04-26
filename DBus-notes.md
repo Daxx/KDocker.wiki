@@ -49,7 +49,8 @@ Created by qmake:
     Name=com.kdocker
     Exec=/usr/share/kdocker/kdocker-daemon  
 
-[D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
+[D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html) 
+[D-Bus Activation](http://standards.freedesktop.org/desktop-entry-spec/latest/ar01s07.html)
 
 ### Build / Install
 
