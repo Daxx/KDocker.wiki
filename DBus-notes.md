@@ -58,7 +58,7 @@ Oh dear! Makefiles.
 Normally, compile to a build directory and run from there but d-bus activation requires the .service file to be in either /usr.. or $HOME.. which, logically, would be available only after a full install.  
 Moreover, the /usr..service file must Exec=INSTALL_PATH whereas $HOME..service must Exec=BUILD_PATH, so the .service files differ by location and content.  
 Once installed to $HOME.. (which overrides /usr..), it would be impertinent to assume that the .service file belongs to us, therefore difficult to delete.  
-It might be wiser to detect whether the .service file exists from the kdocker client and suggest starting it manually, otherwise - or just recommend to install, first.  Then: How to test a new version without overwriting a live .service file which points to another version in use?  
+It might be wiser to detect whether the .service file exists from the kdocker client, otherwise suggest starting it manually - or just recommend to install, first.  Then: How to test a new version without overwriting a live .service file which points to another version in use?  
 - Version the service name?  com.kdocker.v5-0  
 - Just hope that self-builders read the INSTALL file. 
 - make local-service; make local-service-clean  (available but only suggested)
