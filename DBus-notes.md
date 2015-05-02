@@ -61,7 +61,7 @@ Once installed to $HOME.. (which overrides /usr..), it would be rude to assume t
 It might be wiser to detect whether the .service file exists from the kdocker client and suggest starting it manually, otherwise - or just recommend to install, first.  Then: How to test a new version without overwriting a live .service file which points to another version in use?  
 - Version the service name?  com.kdocker.v5-0  
 - Just hope that self-builders read the INSTALL file. 
-- make local-service; make local-service-clean  (available but not suggested)
+- make local-service; make local-service-clean  (available but only suggested)
 
 ### Introspection  
 > D-Bus objects may support the interface org.freedesktop.DBus.Introspectable.
