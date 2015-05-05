@@ -49,6 +49,10 @@ Created by qmake:
     Name=com.kdocker
     Exec=/usr/share/kdocker/kdocker-daemon  
 
+An official way to start the service, manually (if necessary):  
+
+    dbus-send --session --print-reply --dest=org.freedesktop.DBus /org/freedesktop/DBus org.freedesktop.DBus.StartServiceByName string:com.kdocker uint32:0
+
 [D-Bus activation from desktop files](http://lists.freedesktop.org/archives/xdg/2013-June/012828.html)  
 [D-Bus Activation](http://standards.freedesktop.org/desktop-entry-spec/latest/ar01s07.html) (TODO: .desktop ?)
 
