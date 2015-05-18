@@ -79,6 +79,7 @@ com.kdocker.xml
     qdbusxml2cpp com.kdocker.xml -p com_kdocker_proxy.cpp
 
 https://techbase.kde.org/Development/Tutorials/D-Bus/Creating_Interfaces  
+https://techbase.kde.org/Development/Tutorials/D-Bus/Accessing_Interfaces#Using_QDBusInterface  
 
 ### ToDo:
 appdata.xml  (+ADD+: also provides kdocker-daemon binary)  
