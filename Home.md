@@ -1,2 +1,4 @@
-[[DBus notes]]
+[[DBus notes]]  
+
+[[Session notes]]  
 
